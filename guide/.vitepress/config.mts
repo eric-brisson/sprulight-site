@@ -46,14 +46,14 @@ export default defineConfig({
       },
       {
         text: "Collection",
-        items: [{ text: "Boxes and factions", link: "/collection/boxes-and-factions" }],
+        items: [{ text: "Box sets", link: "/collection/box-sets" }],
       },
       {
         text: "Atelier",
-        items: [{ text: "Tiles and progress rings", link: "/atelier/tiles-and-rings" }],
+        items: [{ text: "Tiles and progress bands", link: "/atelier/tiles-and-bands" }],
       },
       {
-        text: "Assembly",
+        text: "Sessions",
         items: [
           { text: "Start a session", link: "/assembly/start-a-session" },
           { text: "Stop vs Finish", link: "/assembly/stop-vs-finish" },
@@ -62,6 +62,17 @@ export default defineConfig({
       {
         text: "Journal",
         items: [{ text: "Notes, photos and stages", link: "/journal/notes-and-photos" }],
+      },
+      {
+        text: "Paints",
+        items: [
+          { text: "Your paints", link: "/paints/your-paints" },
+          { text: "Recipes", link: "/paints/recipes" },
+        ],
+      },
+      {
+        text: "Stats",
+        items: [{ text: "Progress and time", link: "/progress/stats" }],
       },
       {
         text: "Help",

@@ -12,4 +12,8 @@ Every entry belongs to **Assembly** or **Painting**, so the history keeps its co
 
 ## Browse the history
 
-Open a model to see its entries, paints and recorded sessions. The Journal tab shows everything by day, stage, faction, box, unit or photos.
+Open a model to see its entries, paints and recorded sessions. The **Journal** tab lists every entry by day. Narrow it by stage, by faction, box set or unit, or to entries with photos, and search the notes and model names.
+
+## Turn a note into a recipe
+
+Wrote down the paints you used? Touch and hold the entry and choose **Make Recipe…**. The paints you named become the recipe's steps. See [Recipes](/paints/recipes).

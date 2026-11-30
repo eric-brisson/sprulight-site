@@ -6,9 +6,9 @@ No. SpruLight has no account of its own and no server. If iCloud is on, your dat
 
 ## Does it sync between my iPad and iPhone?
 
-Yes, through iCloud. Sign in with the same Apple ID on both, and make sure iCloud is on for SpruLight (Settings app → your name → iCloud). Your collection, recorded time, journal (photos included) and paints then sync by themselves. The paint catalog comes with the app and stays on each device.
+Yes, through iCloud. Sign in with the same Apple ID on both, and make sure iCloud is on for SpruLight (Settings app → your name → iCloud). Your collection, recorded time, journal (photos included), paints and recipes then sync by themselves. The paint catalog comes with the app and stays on each device.
 
-If something you saved on one device doesn't show on the other, choose **Sync Now** in the **…** menu.
+If something you saved on one device doesn't show on the other, choose **Sync Now** in the Settings menu (the gear button).
 
 ## Can I keep everything on one device?
 
