@@ -92,6 +92,7 @@
 .vp-doc figure.shot img { display: block; height: auto; }
 .vp-doc figure.shot-portrait img { width: 100%; max-width: 340px; }
 .vp-doc figure.shot-wide img { width: 100%; }
+.vp-doc figure.shot-medium img { width: 100%; max-width: 460px; }
 .vp-doc figure.shot figcaption {
   margin-top: 10px;
   font-size: 13px;

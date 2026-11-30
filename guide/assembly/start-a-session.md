@@ -23,7 +23,24 @@ Assembly and painting are timed separately, and every model keeps its own time.
 
 ## Paint a batch
 
-Painting several models at once? In the Atelier, tap **Paint a Batch**, select the assembled models and tap **Start Painting**. One clock times them all, and the time is shared equally. A journal entry, paints and [recipes](/paints/recipes) added from the batch go on every model in it.
+Painting several models at once? In the Atelier, tap **Paint a Batch** (the button at the top right), select the assembled models and tap **Start Painting**.
+
+<figure class="shot shot-portrait">
+
+![The Paint a Batch sheet: models ready for painting with a check circle each; Marine #7, #8 and #10 are checked and the button reads Start Painting (3).](/screenshots/batch-picker.png)
+
+<figcaption>Choose the models, then Start Painting.</figcaption>
+</figure>
+
+ One clock times them all, and the time is shared equally. A journal entry, paints and [recipes](/paints/recipes) added from the batch go on every model in it.
+
+<figure class="shot shot-portrait">
+
+![The batch screen for Marine ×3: a running clock, Painting · Running · 3 models, Pause, Stop and Finish, the three models, and Add Entry and Add Paints, which apply to all three.](/screenshots/batch-screen.png)
+
+<figcaption>A running batch. Entries and paints added here go on every model.</figcaption>
+</figure>
+
 
 ## Forgot to start the timer?
 

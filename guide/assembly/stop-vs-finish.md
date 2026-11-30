@@ -19,6 +19,14 @@ Use **Finish** when the stage is done. For assembly, the model is marked assembl
 
 After **Stop** or **Finish**, a banner offers **Undo** for a few seconds. It puts the timer back as it was.
 
+<figure class="shot shot-medium">
+
+![A banner reading Session recorded · 29s, with an Undo button.](/screenshots/undo-banner.png)
+
+<figcaption>The banner after Stop.</figcaption>
+</figure>
+
+
 ## Pause
 
 **Pause** saves the time so far as its own session and freezes the clock. **Resume** starts a new session, so the time you were away is never counted.
