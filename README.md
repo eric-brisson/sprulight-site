@@ -27,7 +27,7 @@ Their text is **not** written here. It comes from the app repository, which owns
 - `Reference/support.md` becomes `/support/`
 
 Edit those two files in the app repository, then rebuild. The build reads the app repository
-from `~/Projects/github/supply-depot/SupplyDepot`; point it elsewhere with `SPRULIGHT_APP_REPO`
+from `~/Projects/github/sprulight/SpruLight`; point it elsewhere with `SPRULIGHT_APP_REPO`
 (for example, a worktree with unmerged changes). Never edit `docs/privacy/index.html` or
 `docs/support/index.html` by hand: the next build overwrites them.
 

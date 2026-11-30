@@ -7,7 +7,7 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const origin = "https://sprulight.com";
 const appRepo =
   process.env.SPRULIGHT_APP_REPO ??
-  path.join(os.homedir(), "Projects/github/supply-depot/SupplyDepot");
+  path.join(os.homedir(), "Projects/github/sprulight/SpruLight");
 
 // Release day: fill in both values from App Store Connect and rebuild. Every "Coming soon" pill
 // becomes a download button and the Smart App Banner turns on. Leave them empty until then.
