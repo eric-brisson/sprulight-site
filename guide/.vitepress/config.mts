@@ -42,6 +42,8 @@ export default defineConfig({
         items: [
           { text: "What is SpruLight?", link: "/getting-started/what-is-sprulight" },
           { text: "Add your first box", link: "/getting-started/add-your-first-box" },
+          { text: "Your first session", link: "/getting-started/first-session" },
+          { text: "iCloud and your devices", link: "/getting-started/icloud" },
         ],
       },
       {
