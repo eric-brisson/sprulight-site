@@ -16,6 +16,20 @@ A recipe saves how you paint a color: the paints you use, in order, so you can p
 3. Tap **Add Step**. Pick a **Technique** first if you want one, then tap the paint.
 4. Repeat for each step, then tap **Save**.
 
+<figure class="shot shot-portrait">
+
+![The Recipes list: Protoss gold, Terran blue armour and Zerg purple carapace, each with its paint swatches and step count.](/screenshots/recipe-list.png)
+
+<figcaption>Your recipes, with each one's paints.</figcaption>
+</figure>
+
+<figure class="shot shot-portrait">
+
+![The paint picker after Add Step, with the Technique menu open: None, Primer, Basecoat, Contrast, Shade, Layer, Highlight, Edge highlight, Drybrush, Glaze and Varnish.](/screenshots/technique.png)
+
+<figcaption>Pick a technique, or leave it on None, then tap a paint.</figcaption>
+</figure>
+
 ## Techniques and notes
 
 A step's technique is optional: primer, basecoat, contrast, shade, layer, highlight, edge highlight, drybrush, glaze or varnish. Tap a step to change its paint or technique, or to add a note like "thinned 1:1".

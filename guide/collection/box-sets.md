@@ -11,9 +11,24 @@ At the top, a summary: how many models you own, how many box sets and copies, ho
 
 Each box set shows its copies, models, a progress bar and its time. Reorder them with the arrows button.
 
+<figure class="shot shot-portrait">
+
+![The Collection: 73 models owned in 5 box sets, then the box sets in the Atelier, each with its counts, progress bar and time.](/screenshots/collection-list-crop.png)
+
+<figcaption>The Collection.</figcaption>
+</figure>
+
 ## A box set's page
 
 Open a box set to see:
+
+<figure class="shot shot-portrait">
+
+![A box set's page: Show in Atelier, Copies owned with a stepper, total models, assembly and painting time, then Progress for Terran.](/screenshots/collection-boxset-crop.png)
+
+<figcaption>A box set's page.</figcaption>
+</figure>
+
 
 - **Show in Atelier**, to put it on your workbench or set it aside.
 - **Copies owned**, if you have more than one.
