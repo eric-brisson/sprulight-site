@@ -13,7 +13,7 @@ search) that keeps the same promises about analytics, cookies and third-party re
 | `src/layout.html` | The shared `<head>`, header and footer. |
 | `src/home.html`, `src/features.html`, `src/not-found.html` | The home page, the guided Features walkthrough and the 404 page content. |
 | `build.mjs` | Builds `docs/index.html`, `docs/features/`, `docs/privacy/`, `docs/support/`, `docs/404.html` and `docs/sitemap.xml`. A new page is one entry in its `pages` list. |
-| `tools/check.mjs` | Checks links, asset paths, third-party hosts, metadata and contrast. Plain links to `docs.github.com` (the privacy policy links GitHub's statement) and `apps.apple.com` (the download button) are allowed; anything the page would load from another host fails. |
+| `tools/check.mjs` | Checks links, asset paths, third-party hosts, metadata and contrast. Plain links to `docs.github.com` (the privacy policy links GitHub's statement), `apps.apple.com` (the download button) and `testflight.apple.com` (the beta link, from `testFlight.url` in `build.mjs`) are allowed; anything the page would load from another host fails. |
 | `tools/make-images.swift` | Regenerates the icons and the social preview image from the app icon. |
 | `guide/` | The user guide, served at `/guide/`. A VitePress project with its own `package.json`: Markdown pages, the sidebar in `guide/.vitepress/config.mts`, the theme in `guide/.vitepress/theme/custom.css`. It builds into `docs/guide/`, which is gitignored and never committed. |
 | `.github/workflows/pages.yml` | Builds the guide, runs the check and publishes `docs/` (marketing pages plus `docs/guide/`) to GitHub Pages. |

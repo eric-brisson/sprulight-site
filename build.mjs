@@ -16,8 +16,20 @@ const appStore = {
   url: "", // for example "https://apps.apple.com/app/id6745000000"
 };
 
+// Beta: paste the TestFlight public link (App Store Connect → TestFlight → your external group →
+// Public Link) and rebuild. A "Join the Beta" link appears next to every App Store pill or button.
+// Empty means no beta link anywhere.
+const testFlight = {
+  url: "", // for example "https://testflight.apple.com/join/AbCdEfGh"
+};
+
 const comingSoon = `<span class="pill"><span class="dot" aria-hidden="true"></span>Coming soon to the App Store</span>`;
 const downloadButton = `<a class="button" href="${appStore.url}">Download on the App Store</a>`;
+const betaBeforeLaunch = `<a class="button" href="${testFlight.url}">Join the Beta</a><span class="small">Free on TestFlight. Your feedback shapes the 1.0.</span>`;
+const betaAfterLaunch = `<a class="pill pill--link" href="${testFlight.url}">Join the Beta on TestFlight</a>`;
+const appStoreStatus =
+  (appStore.url ? downloadButton : comingSoon) +
+  (testFlight.url ? (appStore.url ? betaAfterLaunch : betaBeforeLaunch) : "");
 
 const pages = [
   {
@@ -164,7 +176,7 @@ for (const page of pages) {
     content = (await readFile(path.join(root, page.source.html), "utf8")).trimEnd();
   }
 
-  content = content.replaceAll("{{appStore}}", appStore.url ? downloadButton : comingSoon);
+  content = content.replaceAll("{{appStore}}", appStoreStatus);
 
   const url = origin + page.path;
   const html = fill(layout, {

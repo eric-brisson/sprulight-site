@@ -305,6 +305,14 @@ h2 {
   background: var(--panel);
   font-weight: 600;
 }
+.pill--link {
+  color: inherit;
+  text-decoration: none;
+}
+.pill--link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
 .dot {
   width: 0.5rem;
   height: 0.5rem;
